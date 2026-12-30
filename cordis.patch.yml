@@ -1,0 +1,16 @@
+# dsh-mp-publisher: one Host row. It owns the article-library scan, the
+# md -> WeChat HTML conversion (engine/convert.js, reused read-only) and
+# the /api/local/mp-publisher REST routes. Disabling the row removes all
+# of them and leaves the article library untouched.
+- insert:
+    - id: mp-publisher
+      name: dsh-mp-publisher
+      config:
+        # REQUIRED: your article library root. One YYYY-MM-DD-* directory
+        # per article, each holding a same-named main .md file. Read-only.
+        articlesRoot: ''
+        # Optional: where converted <basename>.html files land.
+        # Empty = <package>\out.
+        outDir: ''
+        # Default theme: techblue | geekblack | orangeheart | normal | nightpurple
+        theme: techblue

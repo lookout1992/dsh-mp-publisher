@@ -1,0 +1,32 @@
+/* 方案E: 凝夜紫 NightPurple —— 深邃紫调，深度分析感，标题紫强调 */
+h1 { font-size: 22px; font-weight: bold; text-align: center; margin: 30px 0 15px; color: #35304a; }
+h2 { font-size: 19px; font-weight: bold; margin: 28px 0 12px; color: #6f5fa8; line-height: 1.6; border-left: 5px solid #6f5fa8; padding-left: 10px; }
+h3 { font-size: 17px; font-weight: bold; margin: 24px 0 10px; color: #35304a; line-height: 1.6; }
+h4 { font-size: 16px; font-weight: bold; margin: 20px 0 8px; color: #454055; }
+p { font-size: 15px; color: #3a3550; line-height: 26px; letter-spacing: 2px; margin: 10px 0; }
+strong { font-weight: bold; color: #6f5fa8; }
+em { font-style: italic; }
+del { text-decoration: line-through; color: #999; }
+a { color: #6f5fa8; text-decoration: none; border-bottom: 1px solid #6f5fa8; }
+code { font-family: Consolas, Menlo, "Courier New", monospace; background-color: #efecf7; border-radius: 3px; padding: 2px 5px; font-size: 14px; color: #7a63c4; }
+pre { background-color: #23202e; border-radius: 5px; padding: 16px; margin: 15px 0; line-height: 1.6; }
+pre code { background-color: transparent; color: #c3bcd6; padding: 0; font-size: 13px; border-radius: 0; display: block; }
+blockquote { border-left: 4px solid #9b8cc9; background-color: #efecf7; padding: 10px 15px; margin: 15px 0; }
+blockquote p { margin: 0; color: #5d5578; }
+ul { list-style-type: disc; padding-left: 1.5em; margin: 10px 0; }
+ol { list-style-type: decimal; padding-left: 1.5em; margin: 10px 0; }
+li { font-size: 15px; color: #3a3550; line-height: 26px; margin: 5px 0; letter-spacing: 2px; }
+table { border-collapse: collapse; margin: 15px 0; }
+th { background-color: #efecf7; border: 1px solid #cfc8e2; padding: 6px 12px; font-size: 14px; color: #6f5fa8; font-weight: bold; }
+td { border: 1px solid #cfc8e2; padding: 6px 12px; font-size: 14px; color: #3a3550; }
+tr:nth-child(2n) { background-color: #f7f5fb; }
+img { max-width: 100%; margin: 0 auto; border-radius: 4px; display: block; }
+figcaption { text-align: center; color: #948aad; font-size: 13px; margin-top: 5px; }
+hr { border-top: 1px solid #cfc8e2; border-bottom: none; margin: 20px 0; }
+.hljs-keyword, .hljs-selector-tag, .hljs-literal { color: #b39ddb; }
+.hljs-string, .hljs-attr { color: #a8c98f; }
+.hljs-title, .hljs-name, .hljs-function { color: #9fb8e8; }
+.hljs-number, .hljs-symbol { color: #d9ab80; }
+.hljs-comment { color: #75708a; font-style: italic; }
+.hljs-built_in, .hljs-type { color: #d4bc75; }
+.hljs-meta { color: #8fc0c9; }

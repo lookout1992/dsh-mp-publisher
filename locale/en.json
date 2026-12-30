@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "WeChat paste",
+    "description": "Lists the article library (YYYY-MM-DD directories), converts Markdown to WeChat-compatible inline-styled HTML with five switchable themes, previews it in the panel, and hands a paste request to the current session agent: it opens the mp.weixin.qq.com editor, fills the title and digest, pastes the body, and saves the draft. Cover selection and publishing stay manual. Open the WeChat panel in the left sidebar. The library root is the plugin's articlesRoot config (read-only); converted HTML lands under the plugin's out\\ directory. Disabling the plugin removes only the panel and conversion service.",
+    "detail": "docs/DETAIL.md"
+  }
+}

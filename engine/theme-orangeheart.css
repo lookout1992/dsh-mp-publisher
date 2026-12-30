@@ -1,0 +1,32 @@
+/* 方案C: 橙心 OrangeHeart —— 暖橙活力，h2 下划线风，阅读轻松 */
+h1 { font-size: 22px; font-weight: bold; text-align: center; margin: 30px 0 15px; color: #404040; }
+h2 { font-size: 19px; font-weight: bold; margin: 30px 0 14px; color: #f17c67; line-height: 1.6; border-bottom: 2px solid #f6b8a9; padding-bottom: 6px; }
+h3 { font-size: 17px; font-weight: bold; margin: 24px 0 10px; color: #404040; line-height: 1.6; }
+h4 { font-size: 16px; font-weight: bold; margin: 20px 0 8px; color: #505050; }
+p { font-size: 15px; color: #404040; line-height: 26px; letter-spacing: 2px; margin: 10px 0; }
+strong { font-weight: bold; color: #e05f4c; }
+em { font-style: italic; }
+del { text-decoration: line-through; color: #999; }
+a { color: #e05f4c; text-decoration: none; border-bottom: 1px solid #f6b8a9; }
+code { font-family: Consolas, Menlo, "Courier New", monospace; background-color: #fdf0ec; border-radius: 3px; padding: 2px 5px; font-size: 14px; color: #c25643; }
+pre { background-color: #2b2320; border-radius: 6px; padding: 16px; margin: 15px 0; line-height: 1.6; }
+pre code { background-color: transparent; color: #d8c5bd; padding: 0; font-size: 13px; border-radius: 0; display: block; }
+blockquote { border-left: 4px solid #f6b8a9; background-color: #fdf3ef; padding: 10px 15px; margin: 15px 0; }
+blockquote p { margin: 0; color: #7a6157; }
+ul { list-style-type: disc; padding-left: 1.5em; margin: 10px 0; }
+ol { list-style-type: decimal; padding-left: 1.5em; margin: 10px 0; }
+li { font-size: 15px; color: #404040; line-height: 26px; margin: 5px 0; letter-spacing: 2px; }
+table { border-collapse: collapse; margin: 15px 0; }
+th { background-color: #fdf0ec; border: 1px solid #f0cabf; padding: 6px 12px; font-size: 14px; color: #c25643; font-weight: bold; }
+td { border: 1px solid #f0cabf; padding: 6px 12px; font-size: 14px; color: #404040; }
+tr:nth-child(2n) { background-color: #fdf7f4; }
+img { max-width: 100%; margin: 0 auto; border-radius: 6px; display: block; }
+figcaption { text-align: center; color: #b58a7c; font-size: 13px; margin-top: 5px; }
+hr { border-top: 2px solid #f6b8a9; border-bottom: none; margin: 22px 0; }
+.hljs-keyword, .hljs-selector-tag, .hljs-literal { color: #e8a1c5; }
+.hljs-string, .hljs-attr { color: #b8cf8f; }
+.hljs-title, .hljs-name, .hljs-function { color: #f0b8a0; }
+.hljs-number, .hljs-symbol { color: #e8c07a; }
+.hljs-comment { color: #8a756c; font-style: italic; }
+.hljs-built_in, .hljs-type { color: #e0cf7a; }
+.hljs-meta { color: #9fc9c0; }

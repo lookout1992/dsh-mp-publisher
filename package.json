@@ -1,0 +1,29 @@
+{
+  "name": "dsh-mp-publisher",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "WeChat official-account paste plugin for DeepSeek Harness: list your markdown article library, convert to inline-styled HTML with five built-in themes, preview and edit title/digest, then hand the paste request to the current session agent, which fills the mp.weixin.qq.com editor and saves the draft. Cover selection and publishing stay manual by design.",
+  "repository": "https://github.com/lookout92/dsh-mp-publisher",
+  "license": "MIT",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg", "engine", "skills"],
+  "engines": { "dsh": ">=0.4.0-rc.1 <0.5.0" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

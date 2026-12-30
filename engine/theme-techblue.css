@@ -1,0 +1,32 @@
+/* 方案A: 科技蓝 TechBlue —— 全栈蓝风格，技术文章主流，蓝灰冷静 */
+h1 { font-size: 22px; font-weight: bold; text-align: center; margin: 30px 0 15px; color: #3a3a3a; }
+h2 { font-size: 19px; font-weight: bold; margin: 28px 0 12px; color: #266ea9; line-height: 1.6; border-left: 5px solid #266ea9; padding-left: 10px; }
+h3 { font-size: 17px; font-weight: bold; margin: 24px 0 10px; color: #3a3a3a; line-height: 1.6; }
+h4 { font-size: 16px; font-weight: bold; margin: 20px 0 8px; color: #3a3a3a; }
+p { font-size: 15px; color: #3a3a3a; line-height: 26px; letter-spacing: 2px; margin: 10px 0; }
+strong { font-weight: bold; color: #266ea9; }
+em { font-style: italic; }
+del { text-decoration: line-through; color: #999; }
+a { color: #266ea9; text-decoration: none; border-bottom: 1px solid #266ea9; }
+code { font-family: Consolas, Menlo, "Courier New", monospace; background-color: #eef3f8; border-radius: 3px; padding: 2px 5px; font-size: 14px; color: #266ea9; }
+pre { background-color: #1e2b3a; border-radius: 5px; padding: 16px; margin: 15px 0; line-height: 1.6; }
+pre code { background-color: transparent; color: #c0c8d4; padding: 0; font-size: 13px; border-radius: 0; display: block; }
+blockquote { border-left: 4px solid #266ea9; background-color: #eef3f8; padding: 10px 15px; margin: 15px 0; }
+blockquote p { margin: 0; color: #5a6572; }
+ul { list-style-type: disc; padding-left: 1.5em; margin: 10px 0; }
+ol { list-style-type: decimal; padding-left: 1.5em; margin: 10px 0; }
+li { font-size: 15px; color: #3a3a3a; line-height: 26px; margin: 5px 0; letter-spacing: 2px; }
+table { border-collapse: collapse; margin: 15px 0; }
+th { background-color: #eef3f8; border: 1px solid #c5d3e0; padding: 6px 12px; font-size: 14px; color: #266ea9; font-weight: bold; }
+td { border: 1px solid #c5d3e0; padding: 6px 12px; font-size: 14px; color: #3a3a3a; }
+tr:nth-child(2n) { background-color: #f7fafc; }
+img { max-width: 100%; margin: 0 auto; border-radius: 4px; display: block; }
+figcaption { text-align: center; color: #8895a5; font-size: 13px; margin-top: 5px; }
+hr { border-top: 1px solid #c5d3e0; border-bottom: none; margin: 20px 0; }
+.hljs-keyword, .hljs-selector-tag, .hljs-literal { color: #7aa8d8; }
+.hljs-string, .hljs-attr { color: #a3c98f; }
+.hljs-title, .hljs-name, .hljs-function { color: #8fbbe8; }
+.hljs-number, .hljs-symbol { color: #d9a86c; }
+.hljs-comment { color: #6b7a8c; font-style: italic; }
+.hljs-built_in, .hljs-type { color: #d8c07a; }
+.hljs-meta { color: #7fbfc4; }
