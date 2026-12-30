@@ -25,7 +25,7 @@
 ## 安装
 
 ```bash
-git clone https://github.com/lookout92/dsh-mp-publisher.git
+git clone https://github.com/lookout1992/dsh-mp-publisher.git
 ```
 
 然后二选一：
@@ -101,4 +101,3 @@ node --test convert.test.js     # 引擎单测（5 用例）
 ---
 
 [![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
-
